@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Node
+node_modules/
+
+# Generated files
+backend/ai/input/
+backend/ai/output/
+
+# OS
+.DS_Store
+Thumbs.db
